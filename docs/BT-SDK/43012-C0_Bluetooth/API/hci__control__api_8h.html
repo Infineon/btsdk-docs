@@ -2417,6 +2417,9 @@ Macros</h2></td></tr>
 <tr class="memitem:aaf3871d5acd8c3924228ac18023d4016"><td class="memItemLeft" align="right" valign="top"><a class="anchor" id="aaf3871d5acd8c3924228ac18023d4016"></a>
 #define&#160;</td><td class="memItemRight" valign="bottom"><b>HCI_CONTROL_LE_EVENT_EXT_ADVERTISEMENT_REPORT</b>&#160;&#160;&#160;( ( HCI_CONTROL_GROUP_LE &lt;&lt; 8 ) | 0x0A )    /* Advertisement report */</td></tr>
 <tr class="separator:aaf3871d5acd8c3924228ac18023d4016"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a5b26b708685925f5cdf115d68fcf11f0"><td class="memItemLeft" align="right" valign="top"><a class="anchor" id="a5b26b708685925f5cdf115d68fcf11f0"></a>
+#define&#160;</td><td class="memItemRight" valign="bottom"><b>HCI_CONTROL_LE_EVENT_EXT_ADVERTISEMENT_STATE</b>&#160;&#160;&#160;( ( HCI_CONTROL_GROUP_LE &lt;&lt; 8 ) | 0x0B )    /* Event to notify advertisement state */</td></tr>
+<tr class="separator:a5b26b708685925f5cdf115d68fcf11f0"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ae18d9f0853c35df01c076b0f525c9122"><td class="memItemLeft" align="right" valign="top"><a class="anchor" id="ae18d9f0853c35df01c076b0f525c9122"></a>
 #define&#160;</td><td class="memItemRight" valign="bottom"><b>HCI_CONTROL_GATT_EVENT_COMMAND_STATUS</b>&#160;&#160;&#160;( ( HCI_CONTROL_GROUP_GATT &lt;&lt; 8 ) | 0x01 )    /* Command status event for the requested operation */</td></tr>
 <tr class="separator:ae18d9f0853c35df01c076b0f525c9122"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -3743,9 +3746,9 @@ Macros</h2></td></tr>
 <tr class="memitem:ade0493b0a752a04414d80da736a70799"><td class="memItemLeft" align="right" valign="top"><a class="anchor" id="ade0493b0a752a04414d80da736a70799"></a>
 #define&#160;</td><td class="memItemRight" valign="bottom"><b>HCI_CONTROL_LE_AUDIO_EVENT_DEVICE_ROLE</b>&#160;&#160;&#160;( ( HCI_CONTROL_GROUP_LE_AUDIO &lt;&lt; 8 ) | 0x05 )  /* Event to update the LE Audio role */</td></tr>
 <tr class="separator:ade0493b0a752a04414d80da736a70799"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:ad52d80f399b27445d145bc1063a67618"><td class="memItemLeft" align="right" valign="top"><a class="anchor" id="ad52d80f399b27445d145bc1063a67618"></a>
-#define&#160;</td><td class="memItemRight" valign="bottom"><b>HCI_CONTROL_LE_AUDIO_EVENT_INCOMING_CALL</b>&#160;&#160;&#160;( ( HCI_CONTROL_GROUP_LE_AUDIO &lt;&lt; 8 ) | 0x06 )  /* Event to indicate incoming call */</td></tr>
-<tr class="separator:ad52d80f399b27445d145bc1063a67618"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:afca6d8f825469b526d6bd87d89d95e76"><td class="memItemLeft" align="right" valign="top"><a class="anchor" id="afca6d8f825469b526d6bd87d89d95e76"></a>
+#define&#160;</td><td class="memItemRight" valign="bottom"><b>HCI_CONTROL_LE_AUDIO_EVENT_CALL_STATE</b>&#160;&#160;&#160;( ( HCI_CONTROL_GROUP_LE_AUDIO &lt;&lt; 8 ) | 0x06 )  /* Event to update the call state */</td></tr>
+<tr class="separator:afca6d8f825469b526d6bd87d89d95e76"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a669bd913964de7bd4c1ec8a558f58862"><td class="memItemLeft" align="right" valign="top"><a class="anchor" id="a669bd913964de7bd4c1ec8a558f58862"></a>
 #define&#160;</td><td class="memItemRight" valign="bottom"><b>HCI_CONTROL_LE_AUDIO_EVENT_CALL_TERMINATED</b>&#160;&#160;&#160;( ( HCI_CONTROL_GROUP_LE_AUDIO &lt;&lt; 8 ) | 0x07 )  /* Event to indicate termination of the call */</td></tr>
 <tr class="separator:a669bd913964de7bd4c1ec8a558f58862"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -3761,9 +3764,9 @@ Macros</h2></td></tr>
 <tr class="memitem:a91d7edfda49924fa0b5d2a1acf11235d"><td class="memItemLeft" align="right" valign="top"><a class="anchor" id="a91d7edfda49924fa0b5d2a1acf11235d"></a>
 #define&#160;</td><td class="memItemRight" valign="bottom"><b>HCI_CONTROL_LE_AUDIO_EVENT_CALL_FRIENDLY_NAME</b>&#160;&#160;&#160;( ( HCI_CONTROL_GROUP_LE_AUDIO &lt;&lt; 8 ) | 0x0b )  /* Event to indicate the call friendly name */</td></tr>
 <tr class="separator:a91d7edfda49924fa0b5d2a1acf11235d"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a8dfd0b420801538505ff609e9516db13"><td class="memItemLeft" align="right" valign="top"><a class="anchor" id="a8dfd0b420801538505ff609e9516db13"></a>
-#define&#160;</td><td class="memItemRight" valign="bottom"><b>HCI_CONTROL_LE_AUDIO_EVENT_REMOTE_HOLD_CALL</b>&#160;&#160;&#160;( ( HCI_CONTROL_GROUP_LE_AUDIO &lt;&lt; 8 ) | 0x0c )  /* Event to hold remote call */</td></tr>
-<tr class="separator:a8dfd0b420801538505ff609e9516db13"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a04f18732bbb01feaba87a181098d34e4"><td class="memItemLeft" align="right" valign="top"><a class="anchor" id="a04f18732bbb01feaba87a181098d34e4"></a>
+#define&#160;</td><td class="memItemRight" valign="bottom"><b>HCI_CONTROL_LE_AUDIO_EVENT_MIC_STATUS</b>&#160;&#160;&#160;( ( HCI_CONTROL_GROUP_LE_AUDIO &lt;&lt; 8 ) | 0x0c )  /* Event to update the mic status */</td></tr>
+<tr class="separator:a04f18732bbb01feaba87a181098d34e4"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a8b4346c499eea9658ae688c65e25ad5e"><td class="memItemLeft" align="right" valign="top"><a class="anchor" id="a8b4346c499eea9658ae688c65e25ad5e"></a>
 #define&#160;</td><td class="memItemRight" valign="bottom"><b>HCI_CONTROL_LE_AUDIO_EVENT_REQUEST_DATA</b>&#160;&#160;&#160;( ( HCI_CONTROL_GROUP_LE_AUDIO &lt;&lt; 8 ) | 0x0d )  /* Request for audio pcm sample data, lite host */</td></tr>
 <tr class="separator:a8b4346c499eea9658ae688c65e25ad5e"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -3959,6 +3962,18 @@ Macros</h2></td></tr>
 <tr class="memitem:ab64666011679601458059c925941422a"><td class="memItemLeft" align="right" valign="top"><a class="anchor" id="ab64666011679601458059c925941422a"></a>
 #define&#160;</td><td class="memItemRight" valign="bottom"><b>LE_ADV_STATE_LOW_DISCOVERABLE</b>&#160;&#160;&#160;2</td></tr>
 <tr class="separator:ab64666011679601458059c925941422a"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:af317b1fba3e46fe32395d94e0a6aca44"><td class="memItemLeft" align="right" valign="top"><a class="anchor" id="af317b1fba3e46fe32395d94e0a6aca44"></a>
+#define&#160;</td><td class="memItemRight" valign="bottom"><b>LE_EXT_ADV_STATE_IDLE</b>&#160;&#160;&#160;0</td></tr>
+<tr class="separator:af317b1fba3e46fe32395d94e0a6aca44"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ac44b66e80207a6328cd32479ae61a6bc"><td class="memItemLeft" align="right" valign="top"><a class="anchor" id="ac44b66e80207a6328cd32479ae61a6bc"></a>
+#define&#160;</td><td class="memItemRight" valign="bottom"><b>LE_EXT_ADV_STATE_SWIFT_PAIR_HIGH_DUTY_CYCLE</b>&#160;&#160;&#160;1</td></tr>
+<tr class="separator:ac44b66e80207a6328cd32479ae61a6bc"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a152003c8f923d5a196e5327aeba24f24"><td class="memItemLeft" align="right" valign="top"><a class="anchor" id="a152003c8f923d5a196e5327aeba24f24"></a>
+#define&#160;</td><td class="memItemRight" valign="bottom"><b>LE_EXT_ADV_STATE_SWIFT_PAIR_LOW_DUTY_CYCLE</b>&#160;&#160;&#160;2</td></tr>
+<tr class="separator:a152003c8f923d5a196e5327aeba24f24"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ace96c8fa7639c11e359ca3abda779e0d"><td class="memItemLeft" align="right" valign="top"><a class="anchor" id="ace96c8fa7639c11e359ca3abda779e0d"></a>
+#define&#160;</td><td class="memItemRight" valign="bottom"><b>LE_EXT_ADV_STATE_REGULAR_ADV</b>&#160;&#160;&#160;3</td></tr>
+<tr class="separator:ace96c8fa7639c11e359ca3abda779e0d"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a2835f409f5dbe88bc872a037caf02594"><td class="memItemLeft" align="right" valign="top"><a class="anchor" id="a2835f409f5dbe88bc872a037caf02594"></a>
 #define&#160;</td><td class="memItemRight" valign="bottom"><b>HCI_CONTROL_HID_REPORT_CHANNEL_CONTROL</b>&#160;&#160;&#160;0</td></tr>
 <tr class="separator:a2835f409f5dbe88bc872a037caf02594"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -4067,6 +4082,9 @@ Macros</h2></td></tr>
 <tr class="memitem:ab016bb1cb46f2d5608d1e2665f259fe0"><td class="memItemLeft" align="right" valign="top"><a class="anchor" id="ab016bb1cb46f2d5608d1e2665f259fe0"></a>
 #define&#160;</td><td class="memItemRight" valign="bottom"><b>HCI_CONTROL_LE_AUDIO_DEV_ROLE_CALL_CONTROL_CLIENT</b>&#160;&#160;&#160;0x400       /* App acts as call control client */</td></tr>
 <tr class="separator:ab016bb1cb46f2d5608d1e2665f259fe0"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a8c163f7c9f543ea722e44c38be74fd92"><td class="memItemLeft" align="right" valign="top"><a class="anchor" id="a8c163f7c9f543ea722e44c38be74fd92"></a>
+#define&#160;</td><td class="memItemRight" valign="bottom"><b>HCI_CONTROL_LE_AUDIO_DEV_ROLE_REMOTE_CONTROL</b>&#160;&#160;&#160;0x800       /* App acts as remote control */</td></tr>
+<tr class="separator:a8c163f7c9f543ea722e44c38be74fd92"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a9ae8c4b8bb3c3d7279fd56c28b8c18e1"><td class="memItemLeft" align="right" valign="top"><a class="anchor" id="a9ae8c4b8bb3c3d7279fd56c28b8c18e1"></a>
 #define&#160;</td><td class="memItemRight" valign="bottom"><b>HCI_CONTROL_LE_AUDIO_DEV_ROLE_ALL</b>&#160;&#160;&#160;0xFFFFFFFF  /* App supports all LE audio roles */</td></tr>
 <tr class="separator:a9ae8c4b8bb3c3d7279fd56c28b8c18e1"><td class="memSeparator" colspan="2">&#160;</td></tr>
