@@ -2177,48 +2177,12 @@ Macros</h2></td></tr>
 <tr class="memitem:adf4779b67d67a5a7674a74fe3d0311cb"><td class="memItemLeft" align="right" valign="top"><a class="anchor" id="adf4779b67d67a5a7674a74fe3d0311cb"></a>
 #define&#160;</td><td class="memItemRight" valign="bottom"><b>HCI_CONTROL_IFXVH_COMMAND_CUSTOM_DEFINED</b>&#160;&#160;&#160;( ( HCI_CONTROL_GROUP_IFXVH &lt;&lt; 8 ) | 0x07 ) /* Custom Defined Command */</td></tr>
 <tr class="separator:adf4779b67d67a5a7674a74fe3d0311cb"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a72101214d0a4e894889ed431e31ea656"><td class="memItemLeft" align="right" valign="top"><a class="anchor" id="a72101214d0a4e894889ed431e31ea656"></a>
-#define&#160;</td><td class="memItemRight" valign="bottom"><b>HCI_CONTROL_RAS_SET_CS_PARAMS</b>&#160;&#160;&#160;( ( HCI_CONTROL_GROUP_RAS &lt;&lt; 8 ) | 0x00 ) /* Get Peer Features */</td></tr>
-<tr class="separator:a72101214d0a4e894889ed431e31ea656"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:ada9436f706fe31343b578addd70ec952"><td class="memItemLeft" align="right" valign="top"><a class="anchor" id="ada9436f706fe31343b578addd70ec952"></a>
-#define&#160;</td><td class="memItemRight" valign="bottom"><b>HCI_CONTROL_RAS_START_CS</b>&#160;&#160;&#160;( ( HCI_CONTROL_GROUP_RAS &lt;&lt; 8 ) | 0x01 ) /* Get Peer Features */</td></tr>
-<tr class="separator:ada9436f706fe31343b578addd70ec952"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a4020dc9266584c15d517333de600365f"><td class="memItemLeft" align="right" valign="top"><a class="anchor" id="a4020dc9266584c15d517333de600365f"></a>
-#define&#160;</td><td class="memItemRight" valign="bottom"><b>HCI_CONTROL_RAS_READ_FEATURES</b>&#160;&#160;&#160;( ( HCI_CONTROL_GROUP_RAS &lt;&lt; 8 ) | 0x02 ) /* Get Peer Features */</td></tr>
-<tr class="separator:a4020dc9266584c15d517333de600365f"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a6e0f05eb1d1b2d197a306ff0737c7ced"><td class="memItemLeft" align="right" valign="top"><a class="anchor" id="a6e0f05eb1d1b2d197a306ff0737c7ced"></a>
-#define&#160;</td><td class="memItemRight" valign="bottom"><b>HCI_CONTROL_RAS_START_REALTIME_RANGING</b>&#160;&#160;&#160;( ( HCI_CONTROL_GROUP_RAS &lt;&lt; 8 ) | 0x03 ) /* Get Peer Features */</td></tr>
-<tr class="separator:a6e0f05eb1d1b2d197a306ff0737c7ced"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a198af25427be8b2f26f6e4fd384220e6"><td class="memItemLeft" align="right" valign="top"><a class="anchor" id="a198af25427be8b2f26f6e4fd384220e6"></a>
-#define&#160;</td><td class="memItemRight" valign="bottom"><b>HCI_CONTROL_RAS_START_ONDEMAND_RANGING</b>&#160;&#160;&#160;( ( HCI_CONTROL_GROUP_RAS &lt;&lt; 8 ) | 0x04 ) /* Get Peer Features */</td></tr>
-<tr class="separator:a198af25427be8b2f26f6e4fd384220e6"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:aca662c20ab3df9a299cc0c82f3f28254"><td class="memItemLeft" align="right" valign="top"><a class="anchor" id="aca662c20ab3df9a299cc0c82f3f28254"></a>
-#define&#160;</td><td class="memItemRight" valign="bottom"><b>HCI_CONTRAL_RAS_CP_GET_RANGING_DATA</b>&#160;&#160;&#160;( ( HCI_CONTROL_GROUP_RAS &lt;&lt; 8 ) | 0x05 ) /* Get Peer Features */</td></tr>
-<tr class="separator:aca662c20ab3df9a299cc0c82f3f28254"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a39478ec1a698550f54657b19b1d75cf0"><td class="memItemLeft" align="right" valign="top"><a class="anchor" id="a39478ec1a698550f54657b19b1d75cf0"></a>
-#define&#160;</td><td class="memItemRight" valign="bottom"><b>HCI_CONTROL_RAS_CP_RETRIEVE_LOST_SEGMENT</b>&#160;&#160;&#160;( ( HCI_CONTROL_GROUP_RAS &lt;&lt; 8 ) | 0x06 ) /* Get Peer Features */</td></tr>
-<tr class="separator:a39478ec1a698550f54657b19b1d75cf0"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a64ff504335cdf7ff108b3648d7f3a48e"><td class="memItemLeft" align="right" valign="top"><a class="anchor" id="a64ff504335cdf7ff108b3648d7f3a48e"></a>
-#define&#160;</td><td class="memItemRight" valign="bottom"><b>HCI_CONTROL_RAS_CP_ABORT_OPERATION</b>&#160;&#160;&#160;( ( HCI_CONTROL_GROUP_RAS &lt;&lt; 8 ) | 0x07 ) /* Get Peer Features */</td></tr>
-<tr class="separator:a64ff504335cdf7ff108b3648d7f3a48e"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a77e82311f2fc86580f849daa4dce613c"><td class="memItemLeft" align="right" valign="top"><a class="anchor" id="a77e82311f2fc86580f849daa4dce613c"></a>
-#define&#160;</td><td class="memItemRight" valign="bottom"><b>HCI_CONTROL_RAS_CP_SET_FILTER</b>&#160;&#160;&#160;( ( HCI_CONTROL_GROUP_RAS &lt;&lt; 8 ) | 0x08 ) /* Get Peer Features */</td></tr>
-<tr class="separator:a77e82311f2fc86580f849daa4dce613c"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a9c1d41c1f4c22fed6b33bf13d47f76a5"><td class="memItemLeft" align="right" valign="top"><a class="anchor" id="a9c1d41c1f4c22fed6b33bf13d47f76a5"></a>
-#define&#160;</td><td class="memItemRight" valign="bottom"><b>HCI_CONTROL_RAS_CP_SET_PCT</b>&#160;&#160;&#160;( ( HCI_CONTROL_GROUP_RAS &lt;&lt; 8 ) | 0x09 ) /* Get Peer Features */</td></tr>
-<tr class="separator:a9c1d41c1f4c22fed6b33bf13d47f76a5"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:aff31630b16e0121571286a1f82f886a3"><td class="memItemLeft" align="right" valign="top"><a class="anchor" id="aff31630b16e0121571286a1f82f886a3"></a>
-#define&#160;</td><td class="memItemRight" valign="bottom"><b>HCI_CONTROL_RAS_NOTIFY_REAL_TIME</b>&#160;&#160;&#160;( ( HCI_CONTROL_GROUP_RAS &lt;&lt; 8 ) | 0x0A ) /* Get Peer Features */</td></tr>
-<tr class="separator:aff31630b16e0121571286a1f82f886a3"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a788c5c04ac7aab67bc4430371a12f8d1"><td class="memItemLeft" align="right" valign="top"><a class="anchor" id="a788c5c04ac7aab67bc4430371a12f8d1"></a>
-#define&#160;</td><td class="memItemRight" valign="bottom"><b>HCI_CONTROL_RAS_NOTIFY_ON_DEMAND</b>&#160;&#160;&#160;( ( HCI_CONTROL_GROUP_RAS &lt;&lt; 8 ) | 0x0B ) /* Get Peer Features */</td></tr>
-<tr class="separator:a788c5c04ac7aab67bc4430371a12f8d1"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:abe08d0657260dfe3918f71cee5446844"><td class="memItemLeft" align="right" valign="top"><a class="anchor" id="abe08d0657260dfe3918f71cee5446844"></a>
-#define&#160;</td><td class="memItemRight" valign="bottom"><b>HCI_CONTROL_RAS_CP_NOTIFY_READY</b>&#160;&#160;&#160;( ( HCI_CONTROL_GROUP_RAS &lt;&lt; 8 ) | 0x0C ) /* Get Peer Features */</td></tr>
-<tr class="separator:abe08d0657260dfe3918f71cee5446844"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:adfcb83a9bea519fe8133f9a12cdd5ded"><td class="memItemLeft" align="right" valign="top"><a class="anchor" id="adfcb83a9bea519fe8133f9a12cdd5ded"></a>
-#define&#160;</td><td class="memItemRight" valign="bottom"><b>HCI_CONTROL_RAS_CP_NOTIFY_OVERWRITE</b>&#160;&#160;&#160;( ( HCI_CONTROL_GROUP_RAS &lt;&lt; 8 ) | 0x0D ) /* Get Peer Features */</td></tr>
-<tr class="separator:adfcb83a9bea519fe8133f9a12cdd5ded"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a73eff5dbbae391eb8d1d7ad074ca963b"><td class="memItemLeft" align="right" valign="top"><a class="anchor" id="a73eff5dbbae391eb8d1d7ad074ca963b"></a>
+#define&#160;</td><td class="memItemRight" valign="bottom"><b>HCI_CONTROL_RAS_START_CS_PROCEDURE</b>&#160;&#160;&#160;( ( HCI_CONTROL_GROUP_RAS &lt;&lt; 8 ) | 0x00 ) /* Start CS procedure */</td></tr>
+<tr class="separator:a73eff5dbbae391eb8d1d7ad074ca963b"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aee3d810b2f59d82bd79796ba46967128"><td class="memItemLeft" align="right" valign="top"><a class="anchor" id="aee3d810b2f59d82bd79796ba46967128"></a>
+#define&#160;</td><td class="memItemRight" valign="bottom"><b>HCI_CONTROL_RAS_STOP_CS_PROCEDURE</b>&#160;&#160;&#160;( ( HCI_CONTROL_GROUP_RAS &lt;&lt; 8 ) | 0x01 ) /* Stop CS procedure */</td></tr>
+<tr class="separator:aee3d810b2f59d82bd79796ba46967128"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a1df1832cf4d89dbb2ae3435209776f3e"><td class="memItemLeft" align="right" valign="top"><a class="anchor" id="a1df1832cf4d89dbb2ae3435209776f3e"></a>
 #define&#160;</td><td class="memItemRight" valign="bottom"><b>HCI_CONTROL_WIFI_ONBOARDING_COMMAND_SEND_NOTIFICATION</b>&#160;&#160;&#160;( ( HCI_CONTROL_GROUP_WIFI_ONBOARDING &lt;&lt; 8 ) | 0x00 )</td></tr>
 <tr class="separator:a1df1832cf4d89dbb2ae3435209776f3e"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -3479,6 +3443,9 @@ Macros</h2></td></tr>
 <tr class="memitem:aa48e142367503f6bf0501546de7dd031"><td class="memItemLeft" align="right" valign="top"><a class="anchor" id="aa48e142367503f6bf0501546de7dd031"></a>
 #define&#160;</td><td class="memItemRight" valign="bottom"><b>HCI_CONTROL_MISC_EVENT_VERSION</b>&#160;&#160;&#160;( ( HCI_CONTROL_GROUP_MISC &lt;&lt; 8 ) | 0x02 )    /* SDK Version */</td></tr>
 <tr class="separator:aa48e142367503f6bf0501546de7dd031"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aae580c2c92400a4cd7e0a0996fd99b13"><td class="memItemLeft" align="right" valign="top"><a class="anchor" id="aae580c2c92400a4cd7e0a0996fd99b13"></a>
+#define&#160;</td><td class="memItemRight" valign="bottom"><b>HCI_CONTROL_MISC_EVENT_APP_STATUS</b>&#160;&#160;&#160;( ( HCI_CONTROL_GROUP_MISC &lt;&lt; 8 ) | 0x03 )    /* App status */</td></tr>
+<tr class="separator:aae580c2c92400a4cd7e0a0996fd99b13"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a7d8feab8ea72a345e8a5c8c2db4d9e03"><td class="memItemLeft" align="right" valign="top"><a class="anchor" id="a7d8feab8ea72a345e8a5c8c2db4d9e03"></a>
 #define&#160;</td><td class="memItemRight" valign="bottom"><b>HCI_CONTROL_SCRIPT_EVENT_RET_CODE</b>&#160;&#160;&#160;( ( HCI_CONTROL_GROUP_SCRIPT &lt;&lt; 8 ) | 0x01 )   /* Script command return code */</td></tr>
 <tr class="separator:a7d8feab8ea72a345e8a5c8c2db4d9e03"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -3779,33 +3746,33 @@ Macros</h2></td></tr>
 <tr class="memitem:ae5e740455256a4329f19746dc8ec9832"><td class="memItemLeft" align="right" valign="top"><a class="anchor" id="ae5e740455256a4329f19746dc8ec9832"></a>
 #define&#160;</td><td class="memItemRight" valign="bottom"><b>HCI_CONTROL_LE_AUDIO_EVENT_STOPPED</b>&#160;&#160;&#160;( ( HCI_CONTROL_GROUP_LE_AUDIO &lt;&lt; 8 ) | 0x0f )  /* Command for audio stop completed */</td></tr>
 <tr class="separator:ae5e740455256a4329f19746dc8ec9832"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a1ddf5b4b8f8b8985bc881159c55f73de"><td class="memItemLeft" align="right" valign="top"><a class="anchor" id="a1ddf5b4b8f8b8985bc881159c55f73de"></a>
-#define&#160;</td><td class="memItemRight" valign="bottom"><b>HCI_CONTROL_LE_AUDIO_EVENT_APP_STATUS</b>&#160;&#160;&#160;( ( HCI_CONTROL_GROUP_LE_AUDIO &lt;&lt; 8 ) | 0x10 )  /* Event to update the app status */</td></tr>
-<tr class="separator:a1ddf5b4b8f8b8985bc881159c55f73de"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a79da6892468ed2b5d5a231249d5b7914"><td class="memItemLeft" align="right" valign="top"><a class="anchor" id="a79da6892468ed2b5d5a231249d5b7914"></a>
-#define&#160;</td><td class="memItemRight" valign="bottom"><b>HCI_CONTROL_LE_AUDIO_EVENT_BIS_INFO</b>&#160;&#160;&#160;( ( HCI_CONTROL_GROUP_LE_AUDIO &lt;&lt; 8 ) | 0x11 )  /* Event for BIS information*/</td></tr>
+#define&#160;</td><td class="memItemRight" valign="bottom"><b>HCI_CONTROL_LE_AUDIO_EVENT_BIS_INFO</b>&#160;&#160;&#160;( ( HCI_CONTROL_GROUP_LE_AUDIO &lt;&lt; 8 ) | 0x10 )  /* Event for BIS information*/</td></tr>
 <tr class="separator:a79da6892468ed2b5d5a231249d5b7914"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:af604e1f1c918ff75944a65f8b3f8cd00"><td class="memItemLeft" align="right" valign="top"><a class="anchor" id="af604e1f1c918ff75944a65f8b3f8cd00"></a>
-#define&#160;</td><td class="memItemRight" valign="bottom"><b>HCI_CONTROL_LE_AUDIO_EVENT_MICS_AICS_DESC</b>&#160;&#160;&#160;( ( HCI_CONTROL_GROUP_LE_AUDIO &lt;&lt; 8 ) | 0x12 )  /* Event to notify MICS AICS description*/</td></tr>
+#define&#160;</td><td class="memItemRight" valign="bottom"><b>HCI_CONTROL_LE_AUDIO_EVENT_MICS_AICS_DESC</b>&#160;&#160;&#160;( ( HCI_CONTROL_GROUP_LE_AUDIO &lt;&lt; 8 ) | 0x11 )  /* Event to notify MICS AICS description*/</td></tr>
 <tr class="separator:af604e1f1c918ff75944a65f8b3f8cd00"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a31150dcefba51a7e3931874ed7dd509c"><td class="memItemLeft" align="right" valign="top"><a class="anchor" id="a31150dcefba51a7e3931874ed7dd509c"></a>
-#define&#160;</td><td class="memItemRight" valign="bottom"><b>HCI_CONTROL_LE_AUDIO_EVENT_MICS_MUTE_STAUS</b>&#160;&#160;&#160;( ( HCI_CONTROL_GROUP_LE_AUDIO &lt;&lt; 8 ) | 0x13 )  /* Event to notify MICS mute status*/</td></tr>
+#define&#160;</td><td class="memItemRight" valign="bottom"><b>HCI_CONTROL_LE_AUDIO_EVENT_MICS_MUTE_STAUS</b>&#160;&#160;&#160;( ( HCI_CONTROL_GROUP_LE_AUDIO &lt;&lt; 8 ) | 0x12 )  /* Event to notify MICS mute status*/</td></tr>
 <tr class="separator:a31150dcefba51a7e3931874ed7dd509c"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:af912ec001d5016cdae10d13114cf9f81"><td class="memItemLeft" align="right" valign="top"><a class="anchor" id="af912ec001d5016cdae10d13114cf9f81"></a>
-#define&#160;</td><td class="memItemRight" valign="bottom"><b>HCI_CONTROL_LE_AUDIO_EVENT_MICS_AICS_INPUT_STATUS</b>&#160;&#160;&#160;( ( HCI_CONTROL_GROUP_LE_AUDIO &lt;&lt; 8 ) | 0x14 )  /* Event to notify MICS AICS input status*/</td></tr>
+#define&#160;</td><td class="memItemRight" valign="bottom"><b>HCI_CONTROL_LE_AUDIO_EVENT_MICS_AICS_INPUT_STATUS</b>&#160;&#160;&#160;( ( HCI_CONTROL_GROUP_LE_AUDIO &lt;&lt; 8 ) | 0x13 )  /* Event to notify MICS AICS input status*/</td></tr>
 <tr class="separator:af912ec001d5016cdae10d13114cf9f81"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a8f56ede7d9b15016e0675d13b13a3ddb"><td class="memItemLeft" align="right" valign="top"><a class="anchor" id="a8f56ede7d9b15016e0675d13b13a3ddb"></a>
-#define&#160;</td><td class="memItemRight" valign="bottom"><b>HCI_CONTROL_LE_AUDIO_EVENT_PRESET_RECORD</b>&#160;&#160;&#160;( ( HCI_CONTROL_GROUP_LE_AUDIO &lt;&lt; 8 ) | 0x15 )  /* Event to send preset record */</td></tr>
+#define&#160;</td><td class="memItemRight" valign="bottom"><b>HCI_CONTROL_LE_AUDIO_EVENT_PRESET_RECORD</b>&#160;&#160;&#160;( ( HCI_CONTROL_GROUP_LE_AUDIO &lt;&lt; 8 ) | 0x14 )  /* Event to send preset record */</td></tr>
 <tr class="separator:a8f56ede7d9b15016e0675d13b13a3ddb"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a411e927e0c98fc8b143935528426c8c7"><td class="memItemLeft" align="right" valign="top"><a class="anchor" id="a411e927e0c98fc8b143935528426c8c7"></a>
-#define&#160;</td><td class="memItemRight" valign="bottom"><b>HCI_CONTROL_LE_AUDIO_EVENT_ACTIVE_PRESET</b>&#160;&#160;&#160;( ( HCI_CONTROL_GROUP_LE_AUDIO &lt;&lt; 8 ) | 0x16)   /* Event to notify active preset */</td></tr>
+#define&#160;</td><td class="memItemRight" valign="bottom"><b>HCI_CONTROL_LE_AUDIO_EVENT_ACTIVE_PRESET</b>&#160;&#160;&#160;( ( HCI_CONTROL_GROUP_LE_AUDIO &lt;&lt; 8 ) | 0x15)   /* Event to notify active preset */</td></tr>
 <tr class="separator:a411e927e0c98fc8b143935528426c8c7"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a7f5dace41075725fddf3c24130fc713c"><td class="memItemLeft" align="right" valign="top"><a class="anchor" id="a7f5dace41075725fddf3c24130fc713c"></a>
-#define&#160;</td><td class="memItemRight" valign="bottom"><b>HCI_CONTROL_LE_AUDIO_EVENT_PACS_RECORD</b>&#160;&#160;&#160;( ( HCI_CONTROL_GROUP_LE_AUDIO &lt;&lt; 8 ) | 0x17)   /* Event to send PACS record */</td></tr>
+#define&#160;</td><td class="memItemRight" valign="bottom"><b>HCI_CONTROL_LE_AUDIO_EVENT_PACS_RECORD</b>&#160;&#160;&#160;( ( HCI_CONTROL_GROUP_LE_AUDIO &lt;&lt; 8 ) | 0x16)   /* Event to send PACS record */</td></tr>
 <tr class="separator:a7f5dace41075725fddf3c24130fc713c"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ad54c56d98dc53560f6bb1699a0b134b9"><td class="memItemLeft" align="right" valign="top"><a class="anchor" id="ad54c56d98dc53560f6bb1699a0b134b9"></a>
-#define&#160;</td><td class="memItemRight" valign="bottom"><b>HCI_CONTROL_LE_AUDIO_EVENT_CONVO_STREAM_STATE</b>&#160;&#160;&#160;( ( HCI_CONTROL_GROUP_LE_AUDIO &lt;&lt; 8 ) | 0X18 )  /* Event to notify bidir mic state */</td></tr>
+#define&#160;</td><td class="memItemRight" valign="bottom"><b>HCI_CONTROL_LE_AUDIO_EVENT_CONVO_STREAM_STATE</b>&#160;&#160;&#160;( ( HCI_CONTROL_GROUP_LE_AUDIO &lt;&lt; 8 ) | 0X17 )  /* Event to notify bidir mic state */</td></tr>
 <tr class="separator:ad54c56d98dc53560f6bb1699a0b134b9"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a1ddf5b4b8f8b8985bc881159c55f73de"><td class="memItemLeft" align="right" valign="top"><a class="anchor" id="a1ddf5b4b8f8b8985bc881159c55f73de"></a>
+#define&#160;</td><td class="memItemRight" valign="bottom"><b>HCI_CONTROL_LE_AUDIO_EVENT_APP_STATUS</b>&#160;&#160;&#160;( ( HCI_CONTROL_GROUP_LE_AUDIO &lt;&lt; 8 ) | 0x19 )  /* Event to update the app status */</td></tr>
+<tr class="separator:a1ddf5b4b8f8b8985bc881159c55f73de"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:aa4d5599db3e9118ab4dd5947b0e6aa38"><td class="memItemLeft" align="right" valign="top"><a class="anchor" id="aa4d5599db3e9118ab4dd5947b0e6aa38"></a>
 #define&#160;</td><td class="memItemRight" valign="bottom"><b>HCI_CONTROL_IFXVH_EVENT_HOST_CAPABILITIES</b>&#160;&#160;&#160;( ( HCI_CONTROL_GROUP_IFXVH &lt;&lt; 8 ) | 0x00 ) /* Get host capabilities */</td></tr>
 <tr class="separator:aa4d5599db3e9118ab4dd5947b0e6aa38"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -3854,6 +3821,30 @@ Macros</h2></td></tr>
 <tr class="memitem:a69674f15df2059be33f2a0f582199b4b"><td class="memItemLeft" align="right" valign="top"><a class="anchor" id="a69674f15df2059be33f2a0f582199b4b"></a>
 #define&#160;</td><td class="memItemRight" valign="bottom"><b>HCI_CONTROL_RAS_EVENT_DATA_OVERWRITE</b>&#160;&#160;&#160;( ( HCI_CONTROL_GROUP_RAS &lt;&lt; 8 ) | 0x07 ) /* Received data overwrite notification */</td></tr>
 <tr class="separator:a69674f15df2059be33f2a0f582199b4b"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a2f7d579f2e722baee93f733a15d0cdea"><td class="memItemLeft" align="right" valign="top"><a class="anchor" id="a2f7d579f2e722baee93f733a15d0cdea"></a>
+#define&#160;</td><td class="memItemRight" valign="bottom"><b>HCI_CONTROL_RAS_CS_EVENT_SECURITY_ENABLE</b>&#160;&#160;&#160;( ( HCI_CONTROL_GROUP_RAS &lt;&lt; 8 ) | 0x08 ) /* CS Security complete */</td></tr>
+<tr class="separator:a2f7d579f2e722baee93f733a15d0cdea"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a9048fa35da4a9958f74604fddcf4c98f"><td class="memItemLeft" align="right" valign="top"><a class="anchor" id="a9048fa35da4a9958f74604fddcf4c98f"></a>
+#define&#160;</td><td class="memItemRight" valign="bottom"><b>HCI_CONTROL_RAS_CS_EVENT_READ_REMOTE_CAPABILITIES_COMPLETE</b>&#160;&#160;&#160;( ( HCI_CONTROL_GROUP_RAS &lt;&lt; 8 ) | 0x09 ) /* CS Read remote capabilities complete */</td></tr>
+<tr class="separator:a9048fa35da4a9958f74604fddcf4c98f"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ace6f263c41b7df69e56c291ce4522ecd"><td class="memItemLeft" align="right" valign="top"><a class="anchor" id="ace6f263c41b7df69e56c291ce4522ecd"></a>
+#define&#160;</td><td class="memItemRight" valign="bottom"><b>HCI_CONTROL_RAS_CS_EVENT_READ_REMOTE_FAE_TABLE_COMPLETE</b>&#160;&#160;&#160;( ( HCI_CONTROL_GROUP_RAS &lt;&lt; 8 ) | 0x0a ) /* CS Read remote FAE table complete */</td></tr>
+<tr class="separator:ace6f263c41b7df69e56c291ce4522ecd"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ad57c4708e03d44f9f2a7d7f68ee9dd65"><td class="memItemLeft" align="right" valign="top"><a class="anchor" id="ad57c4708e03d44f9f2a7d7f68ee9dd65"></a>
+#define&#160;</td><td class="memItemRight" valign="bottom"><b>HCI_CONTROL_RAS_CS_EVENT_CS_CONFIG_COMPLETE</b>&#160;&#160;&#160;( ( HCI_CONTROL_GROUP_RAS &lt;&lt; 8 ) | 0x0b ) /* CS config complete event */</td></tr>
+<tr class="separator:ad57c4708e03d44f9f2a7d7f68ee9dd65"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a5aac7768f0e05e96f1e2a86b95a67507"><td class="memItemLeft" align="right" valign="top"><a class="anchor" id="a5aac7768f0e05e96f1e2a86b95a67507"></a>
+#define&#160;</td><td class="memItemRight" valign="bottom"><b>HCI_CONTROL_RAS_CS_EVENT_PROCEDURE_ENABLE</b>&#160;&#160;&#160;( ( HCI_CONTROL_GROUP_RAS &lt;&lt; 8 ) | 0x0d ) /* CS Procedure enabled */</td></tr>
+<tr class="separator:a5aac7768f0e05e96f1e2a86b95a67507"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a0923f624d8adede51e8ae291fd9112a4"><td class="memItemLeft" align="right" valign="top"><a class="anchor" id="a0923f624d8adede51e8ae291fd9112a4"></a>
+#define&#160;</td><td class="memItemRight" valign="bottom"><b>HCI_CONTROL_RAS_CS_EVENT_PROCEDURE_DONE</b>&#160;&#160;&#160;( ( HCI_CONTROL_GROUP_RAS &lt;&lt; 8 ) | 0x0e ) /* CS Procedure done */</td></tr>
+<tr class="separator:a0923f624d8adede51e8ae291fd9112a4"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a6efaf53d612f3f95aadc89efa0305376"><td class="memItemLeft" align="right" valign="top"><a class="anchor" id="a6efaf53d612f3f95aadc89efa0305376"></a>
+#define&#160;</td><td class="memItemRight" valign="bottom"><b>HCI_CONTROL_RAS_CS_EVENT_PROCEDURE_ENABLED</b>&#160;&#160;&#160;( ( HCI_CONTROL_GROUP_RAS &lt;&lt; 8 ) | 0x0d ) /* CS Procedure enabled */</td></tr>
+<tr class="separator:a6efaf53d612f3f95aadc89efa0305376"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a144c6503fc2814104dcdfdff76848f20"><td class="memItemLeft" align="right" valign="top"><a class="anchor" id="a144c6503fc2814104dcdfdff76848f20"></a>
+#define&#160;</td><td class="memItemRight" valign="bottom"><b>HCI_CONTROL_RAS_CS_EVENT_SECURITY_ENABLED</b>&#160;&#160;&#160;( ( HCI_CONTROL_GROUP_RAS &lt;&lt; 8 ) | 0x08 ) /* CS Security complete */</td></tr>
+<tr class="separator:a144c6503fc2814104dcdfdff76848f20"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a7b207f27bff90d3053710a2f77aac107"><td class="memItemLeft" align="right" valign="top"><a class="anchor" id="a7b207f27bff90d3053710a2f77aac107"></a>
 #define&#160;</td><td class="memItemRight" valign="bottom"><b>HCI_CONTROL_WIFI_ONBOARDING_EVENT_WRITE_REQUEST</b>&#160;&#160;&#160;( ( HCI_CONTROL_GROUP_WIFI_ONBOARDING &lt;&lt; 8 ) | 0x00 )</td></tr>
 <tr class="separator:a7b207f27bff90d3053710a2f77aac107"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -4175,6 +4166,18 @@ Macros</h2></td></tr>
 <tr class="memitem:a1cefb777d841025ea92ed36039e63038"><td class="memItemLeft" align="right" valign="top"><a class="anchor" id="a1cefb777d841025ea92ed36039e63038"></a>
 #define&#160;</td><td class="memItemRight" valign="bottom"><b>HCI_CONTROL_PANU_STATUS_FAIL_CONN_TOUT</b>&#160;&#160;&#160;3   /* Link loss occured due to connection timeout */</td></tr>
 <tr class="separator:a1cefb777d841025ea92ed36039e63038"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:af03bbb3bef46d2314b3510a228fb44b6"><td class="memItemLeft" align="right" valign="top"><a class="anchor" id="af03bbb3bef46d2314b3510a228fb44b6"></a>
+#define&#160;</td><td class="memItemRight" valign="bottom"><b>HCI_CONTROL_PANNAP_STATUS_SUCCESS</b>&#160;&#160;&#160;4   /* Connection successfully opened */</td></tr>
+<tr class="separator:af03bbb3bef46d2314b3510a228fb44b6"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a0a8463aef96c65530522ab8aa27f44b5"><td class="memItemLeft" align="right" valign="top"><a class="anchor" id="a0a8463aef96c65530522ab8aa27f44b5"></a>
+#define&#160;</td><td class="memItemRight" valign="bottom"><b>HCI_CONTROL_PANNAP_STATUS_FAIL_SDP</b>&#160;&#160;&#160;5   /* Open failed due to SDP */</td></tr>
+<tr class="separator:a0a8463aef96c65530522ab8aa27f44b5"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a1c228085e5d42ee49390b8304aa65f56"><td class="memItemLeft" align="right" valign="top"><a class="anchor" id="a1c228085e5d42ee49390b8304aa65f56"></a>
+#define&#160;</td><td class="memItemRight" valign="bottom"><b>HCI_CONTROL_PANNAP_STATUS_FAIL_RFCOMM</b>&#160;&#160;&#160;6   /* Open failed due to RFCOMM */</td></tr>
+<tr class="separator:a1c228085e5d42ee49390b8304aa65f56"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ad9388c58d3d754b97fd3bcbad47f1e1f"><td class="memItemLeft" align="right" valign="top"><a class="anchor" id="ad9388c58d3d754b97fd3bcbad47f1e1f"></a>
+#define&#160;</td><td class="memItemRight" valign="bottom"><b>HCI_CONTROL_PANNAP_STATUS_FAIL_CONN_TOUT</b>&#160;&#160;&#160;7   /* Link loss occured due to connection timeout */</td></tr>
+<tr class="separator:ad9388c58d3d754b97fd3bcbad47f1e1f"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:acfc0a632322365bf29dc690a558715d7"><td class="memItemLeft" align="right" valign="top"><a class="anchor" id="acfc0a632322365bf29dc690a558715d7"></a>
 #define&#160;</td><td class="memItemRight" valign="bottom"><b>HCI_CONTROL_HIDD_KEY_IR</b>&#160;&#160;&#160;0xf0</td></tr>
 <tr class="separator:acfc0a632322365bf29dc690a558715d7"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -4271,6 +4274,36 @@ Macros</h2></td></tr>
 <tr class="memitem:a4e11b4701e64e1fdfc4bc6ddb1eace3c"><td class="memItemLeft" align="right" valign="top"><a class="anchor" id="a4e11b4701e64e1fdfc4bc6ddb1eace3c"></a>
 #define&#160;</td><td class="memItemRight" valign="bottom"><b>HCI_CONTROL_LEA_MUTE_AND_VOLUME_STATUS</b>&#160;&#160;&#160;2</td></tr>
 <tr class="separator:a4e11b4701e64e1fdfc4bc6ddb1eace3c"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aab69bbe99d2bd0b720e762306383c643"><td class="memItemLeft" align="right" valign="top"><a class="anchor" id="aab69bbe99d2bd0b720e762306383c643"></a>
+#define&#160;</td><td class="memItemRight" valign="bottom"><b>HCI_CONTROL_MISC_APP_STATE_CONNECTED</b>&#160;&#160;&#160;0</td></tr>
+<tr class="separator:aab69bbe99d2bd0b720e762306383c643"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a0d4964c75233d455b593db3ae857a53b"><td class="memItemLeft" align="right" valign="top"><a class="anchor" id="a0d4964c75233d455b593db3ae857a53b"></a>
+#define&#160;</td><td class="memItemRight" valign="bottom"><b>HCI_CONTROL_MISC_APP_STATE_MTU_CONFIGURED</b>&#160;&#160;&#160;1</td></tr>
+<tr class="separator:a0d4964c75233d455b593db3ae857a53b"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a2b4314436764141d561b5ab8b822dbe5"><td class="memItemLeft" align="right" valign="top"><a class="anchor" id="a2b4314436764141d561b5ab8b822dbe5"></a>
+#define&#160;</td><td class="memItemRight" valign="bottom"><b>HCI_CONTROL_MISC_APP_STATE_DISCOVERY_COMPLETE</b>&#160;&#160;&#160;2</td></tr>
+<tr class="separator:a2b4314436764141d561b5ab8b822dbe5"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a89efa0c7a63ad3ffef5f7a03e3d1ceaf"><td class="memItemLeft" align="right" valign="top"><a class="anchor" id="a89efa0c7a63ad3ffef5f7a03e3d1ceaf"></a>
+#define&#160;</td><td class="memItemRight" valign="bottom"><b>HCI_CONTROL_MISC_APP_STATE_INITING</b>&#160;&#160;&#160;3</td></tr>
+<tr class="separator:a89efa0c7a63ad3ffef5f7a03e3d1ceaf"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aef69e3c6de05245ea19b6782a2301949"><td class="memItemLeft" align="right" valign="top"><a class="anchor" id="aef69e3c6de05245ea19b6782a2301949"></a>
+#define&#160;</td><td class="memItemRight" valign="bottom"><b>HCI_CONTROL_MISC_APP_STATE_READY</b>&#160;&#160;&#160;4</td></tr>
+<tr class="separator:aef69e3c6de05245ea19b6782a2301949"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a3f5e429198e1afec02bb65b2d6443802"><td class="memItemLeft" align="right" valign="top"><a class="anchor" id="a3f5e429198e1afec02bb65b2d6443802"></a>
+#define&#160;</td><td class="memItemRight" valign="bottom"><b>HCI_CONTROL_MISC_APP_STATE_DISCONNECTING</b>&#160;&#160;&#160;5</td></tr>
+<tr class="separator:a3f5e429198e1afec02bb65b2d6443802"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a29cfd7947d52a3613390035aa31e4a33"><td class="memItemLeft" align="right" valign="top"><a class="anchor" id="a29cfd7947d52a3613390035aa31e4a33"></a>
+#define&#160;</td><td class="memItemRight" valign="bottom"><b>HCI_CONTROL_MISC_APP_STATE_DISCONNECTED</b>&#160;&#160;&#160;6</td></tr>
+<tr class="separator:a29cfd7947d52a3613390035aa31e4a33"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:af625430936599c1b31252459c1736e0a"><td class="memItemLeft" align="right" valign="top"><a class="anchor" id="af625430936599c1b31252459c1736e0a"></a>
+#define&#160;</td><td class="memItemRight" valign="bottom"><b>HCI_CONTROL_MISC_APP_STATE_INIT_NOTIFYING</b>&#160;&#160;&#160;0</td></tr>
+<tr class="separator:af625430936599c1b31252459c1736e0a"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a69d63c4c83d04100f34efb865b0efa8b"><td class="memItemLeft" align="right" valign="top"><a class="anchor" id="a69d63c4c83d04100f34efb865b0efa8b"></a>
+#define&#160;</td><td class="memItemRight" valign="bottom"><b>HCI_CONTROL_MISC_APP_STATE_INIT_ENABLING</b>&#160;&#160;&#160;1</td></tr>
+<tr class="separator:a69d63c4c83d04100f34efb865b0efa8b"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aa901f86656ddd5223eceffa2fd339239"><td class="memItemLeft" align="right" valign="top"><a class="anchor" id="aa901f86656ddd5223eceffa2fd339239"></a>
+#define&#160;</td><td class="memItemRight" valign="bottom"><b>HCI_CONTROL_MISC_APP_STATE_INIT_READING</b>&#160;&#160;&#160;2</td></tr>
+<tr class="separator:aa901f86656ddd5223eceffa2fd339239"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:affcc5a61433f716652f6a86992688c46"><td class="memItemLeft" align="right" valign="top"><a class="anchor" id="affcc5a61433f716652f6a86992688c46"></a>
 #define&#160;</td><td class="memItemRight" valign="bottom"><b>HCI_CONTROL_LEA_APP_STATE_CONNECTED</b>&#160;&#160;&#160;0</td></tr>
 <tr class="separator:affcc5a61433f716652f6a86992688c46"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -4304,14 +4337,13 @@ Macros</h2></td></tr>
 </table>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
 <div class="textblock"><p>&gt; </p>
-<p>Copyright 2016-2025, Cypress Semiconductor Corporation (an Infineon company) or an affiliate of Cypress Semiconductor Corporation. All rights reserved.</p>
-<p>This software, including source code, documentation and related materials ("Software") is owned by Cypress Semiconductor Corporation or one of its affiliates ("Cypress") and is protected by and subject to worldwide patent protection (United States and foreign), United States copyright laws and international treaty provisions. Therefore, you may use this Software only as provided in the license agreement accompanying the software package from which you obtained this Software ("EULA"). If no EULA applies, Cypress hereby grants you a personal, non-exclusive, non-transferable license to copy, modify, and compile the Software source code solely for use in connection with Cypress's integrated circuit products. Any reproduction, modification, translation, compilation, or representation of this Software except as specified above is prohibited without the express written permission of Cypress.</p>
-<p>Disclaimer: THIS SOFTWARE IS PROVIDED AS-IS, WITH NO WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING, BUT NOT LIMITED TO, NONINFRINGEMENT, IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE. Cypress reserves the right to make changes to the Software without notice. Cypress does not assume any liability arising out of the application or use of the Software or any product or circuit described in the Software. Cypress does not authorize its products for use in any products where a malfunction or failure of the Cypress product may reasonably be expected to result in significant property damage, injury or death ("High Risk Product"). By including Cypress's product in a High Risk Product, the manufacturer of such system or application assumes all risk of such use and in doing so agrees to indemnify Cypress against all liability. </p><pre class="fragment">  HCI Control Protocol Definitions
+<p>(c) 2016-2025, Infineon Technologies AG, or an affiliate of Infineon Technologies AG. All rights reserved. This software, associated documentation and materials ("Software") is owned by Infineon Technologies AG or one of its affiliates ("Infineon") and is protected by and subject to worldwide patent protection, worldwide copyright laws, and international treaty provisions. Therefore, you may use this Software only as provided in the license agreement accompanying the software package from which you obtained this Software. If no license agreement applies, then any use, reproduction, modification, translation, or compilation of this Software is prohibited without the express written permission of Infineon.</p>
+<p>Disclaimer: UNLESS OTHERWISE EXPRESSLY AGREED WITH INFINEON, THIS SOFTWARE IS PROVIDED AS-IS, WITH NO WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING, BUT NOT LIMITED TO, ALL WARRANTIES OF NON-INFRINGEMENT OF THIRD-PARTY RIGHTS AND IMPLIED WARRANTIES SUCH AS WARRANTIES OF FITNESS FOR A SPECIFIC USE/PURPOSE OR MERCHANTABILITY. Infineon reserves the right to make changes to the Software without notice. You are responsible for properly designing, programming, and testing the functionality and safety of your intended application of the Software, as well as complying with any legal requirements related to its use. Infineon does not guarantee that the Software will be free from intrusion, data theft or loss, or other breaches ("Security Breaches"), and Infineon shall have no liability arising out of any Security Breaches. Unless otherwise explicitly approved by Infineon, the Software may not be used in any application where a failure of the Product or any consequences of the use thereof can reasonably be expected to result in personal injury. </p><pre class="fragment"> HCI Control Protocol Definitions
 
 
-    This file provides definitions for the AIROC HCI Control Interface between an MCU
-    and an embedded application running on an Infineon Bluetooth SoC. Please refer to the AIROC
-    HCI Control Protocol Software User Manual (002-16618) for additional details.
+   This file provides definitions for the AIROC HCI Control Interface between an MCU
+   and an embedded application running on an Infineon Bluetooth SoC. Please refer to the AIROC
+   HCI Control Protocol Software User Manual (002-16618) for additional details.
 </pre><h2>Packets exchanged over the UART between MCU and hci_control applications contain a 5-byte header. </h2>
 <h2>| Packet Type | Command Code | Group Code | Packet Length | </h2>
 <h2>|HCI_WICED_PKT(0x19)|HCI_CONTROL_COMMAND_...|HCI_CONTROL_GROUP_...|length(low byte)| length(high byte)| </h2>
